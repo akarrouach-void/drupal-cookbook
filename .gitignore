@@ -1,0 +1,63 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Editors
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+.cache/
+.sass-cache/
+
+# Environment
+.env
+.env.local
+
+# Drupal
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/settings*.php
+/web/sites/simpletest/
+/web/core/
+/sites/*/files/
+/sites/*/private/
+/sites/*/settings*.php
+/sites/simpletest/
+sites/default/files/
+sites/default/private/
+sites/default/settings*.php
+# Composer vendor directory
+vendor/
+
+# Local environment and sensitive files
+.env*
+composer.phar
+
+# Local Drupal settings
+/web/sites/*/settings.local.php
+/sites/*/settings.local.php
+
+# Certificates and local tooling
+mkcert/
+
+# Build and distribution
+dist/
+build/
+manual-backup.sql
